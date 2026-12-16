@@ -189,7 +189,7 @@ const ALL_PROVINCES = [
                 { name: "Candi Borobudur",            type: "Bangunan Bersejarah", rarity: "legendary",   power: 9 },
                 { name: "Industri Tekstil",           type: "Sektor Ekonomi",      rarity: "commonplus",    power: 2 },
                 { name: "Rumah Joglo",                type: "Rumah Adat",          rarity: "epic",        power: 8 },
-                { name: "Keris",                      type: "Senjata Tradisional", rarity: "mythic",    power: 10 },
+                { name: "Wedhung",                     type: "Senjata Tradisional", rarity: "mythic",    power: 10 },
                 { name: "Jawi Jangkep",               type: "Pakaian Adat",        rarity: "magis",        power: 12 },
                 { name: "Demung",                     type: "Alat Musik",          rarity: "sakral",    power: 11 },
                 { name: "Tari Serimpi",               type: "Tarian",              rarity: "rarestar",power: 6 },
